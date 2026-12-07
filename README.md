@@ -1,18 +1,30 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Poornam Goddali
-=======================================================================================================================================
+# Hi, I'm Poornam Sai Goddali
 
-Data Analyst | Market Research | Consumer Analytics
----------------------------------------------------
+### Product, data and AI | MS Data Science at Indiana University Bloomington, graduating May 2027
 
-Hey there! 👋 Welcome to my GitHub! I'm all about creating cool stuff with AI, data, and a touch of creativity. You'll find projects here that mix tech and fun, like recommending Taylor Swift songs 🎶, building AI tools for movies 🎥, and even analyzing marketing campaigns 📊. I’ve also got 2 years of experience as a Data Analyst at Clootrack, where I worked on market research and consumer analytics using text analytics and NLP. It’s been an exciting ride turning messy data into meaningful insights and helping brands understand their customers better. Feel free to explore, fork, or just drop a star ⭐ if you like what you see. Let’s build something awesome together! 😊
+I like building products that turn messy data into decisions people can act on.
 
-* 🌍  I'm based in Bloomington, Indiana, USA
-* 🖥️  See my portfolio at [https://poornamgoddali.com/](http://https://poornamgoddali.com/)
-* ✉️  You can contact me at [poornamg22@gmail.com](mailto:poornamg22@gmail.com)
-* 🚀  I'm currently working on [https://letbrief.site/](http://https://letbrief.site/)
-* 🧠  I'm learning AI Agents, RAG Technology
-* 🤝  I'm open to collaborating on any idea that will use data to max limit | got huge data energy in my veins
-* ⚡  Disclaimer: No data was harmed in the making of these projects. Or was it? 👀
+Before grad school I spent two years as a data analyst at Clootrack, an AI startup, using NLP to help Fortune 500 brands understand what their customers were saying. Since then I've done a project management internship at Zoetis, co-founded an AI startup called LetBrief, and worked on AI research and product analytics at Indiana University.
+
+* 🌍  I'm based in Bloomington, Indiana, USA
+* 🖥️  See my portfolio at [poornamgoddali.com](https://poornamgoddali.com/)
+* ✉️  You can contact me at [poornamg22@gmail.com](mailto:poornamg22@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/poornamg)
+* 🚀  I'm currently working on Melon (a career-roadmap tool for students), an AI acquisitions assistant for the IU library, and research measuring countries' AI policy positions in UN speeches
+* 🧠  I'm learning AI agents, RAG and LLM evaluation
+* 🎯  I'm looking for Associate Product Manager and Product Analyst roles starting in 2027
+* 🤝  I'm open to collaborating on any idea that will use data to max limit | got huge data energy in my veins
+* ⚡  Disclaimer: No data was harmed in the making of these projects. Or was it? 👀
+
+### Featured projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Medilyzer](https://github.com/poornam1522/medilyzer-health-passport) | A patient-owned medical passport web app, built at the IU Claude hackathon | TypeScript, Supabase |
+| [Medical transcription search](https://github.com/poornam1522/Keyword-based-Retrieval-System-for-Medical-Transcriptions) | Keyword-based retrieval over medical transcriptions | Python |
+| [Taylor Swift song recommender](https://github.com/poornam1522/Taylor-Swift-Song-Recommendation-System) | Recommends Taylor Swift songs | Python |
+| [AI model for production houses](https://github.com/poornam1522/AI-Model-for-Production-Houses) | An AI model built for film production houses | Python, Jupyter |
+| [Marketing campaign analysis](https://github.com/poornam1522/Marketing-campaign-analysis) | Analysis of marketing campaign performance | Python |
+| [Data visualization project](https://github.com/poornam1522/E538-MyVisualisationProject) | My Information Visualization course project at IU | |
 
 ### Skills
 
@@ -24,7 +36,7 @@ Hey there! 👋 Welcome to my GitHub! I'm all about creating cool stuff with AI,
 
 ### Socials
 
-<p align="left"> <a href="https://www.github.com/poornam1522" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/wave.numberr" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/poornamg" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/@poornamsai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@wave.numberr" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+<p align="left"> <a href="https://www.github.com/poornam1522" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/poornamg" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/@poornamsai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a></p>
 
 ### Badges
 
